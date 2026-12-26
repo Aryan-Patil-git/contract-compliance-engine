@@ -1,5 +1,7 @@
 # Contract & Compliance Review Engine
 
+[![CI](https://github.com/Aryan-Patil-git/contract-compliance-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Aryan-Patil-git/contract-compliance-engine/actions/workflows/ci.yml)
+
 A layout-aware contract review system and reproducible benchmark suite implementing:
 
 - **Layout-aware ingestion** (`TXT`, `MD`, `DOCX`, `PDF`) preserving page numbers, canonical text normalization, exact character offsets, and hidden-text detection.
@@ -37,3 +39,43 @@ python -m training.eval_adapter
 # 5. Start the FastAPI service (with SSE streaming at /review/stream)
 uvicorn contract_engine.api:app --reload --port 8001
 ```
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Doc["Contract (TXT/MD/DOCX/PDF)"] --> Ingest["Layout-Aware Ingestion\n(Offsets & Hidden-Text Strip)"]
+    Ingest --> Seg["Hierarchical Clause\nSegmentation"]
+    Seg --> Cls["Clause Classifier &\nField Extractor"]
+    Seg --> Graph["Cross-Reference &\nDefined-Term Graph"]
+    Cls --> Ret["Hybrid Retrieval\n(BM25 + Dense SVD + RRF)"]
+    Graph --> Ret
+    Ret --> Pol["Deterministic Policy Engine\n(playbook-v1)"]
+    Pol --> Red["Playbook-Guided Redline\nDrafter & Verifier"]
+    Red --> Gate["Human Sign-Off &\nExport Gate"]
+```
+
+## Reproducible Benchmark Results (`B0`–`B7`)
+
+> **Dataset disclosure:** Measured on local synthetic benchmark fixtures (`contract-bench-v1`, held-out `test` split, `n = 4` contracts, dataset hash `7b6d3f44e955a9d2`). These are reproducible harness metrics, not production legal accuracy claims.
+
+Reproduce locally:
+```bash
+python -m benchmarks.run_benchmark --split test
+```
+
+Full report: [benchmarks/reports/2026-12-26T155520Z_contract-test.md](benchmarks/reports/2026-12-26T155520Z_contract-test.md)
+
+| System | Offset Valid | Clause Macro-F1 | Field Exact Match | Ref Edge F1 | High/Blocker Recall | Redline Verifier | p95 / contract |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| B0 | 1.00 | 0.581 | 0.7143 | N/A | 0.7143 | N/A | 5.74 ms |
+| B1 | 1.00 | 0.581 | 0.7143 | N/A | N/A | N/A | 5.09 ms |
+| B2 | 1.00 | 1.000 | 1.0000 | 1.0000 | 1.0000 | N/A | 6.53 ms |
+| B3 | 1.00 | 1.000 | 1.0000 | 1.0000 | 1.0000 | N/A | 10.86 ms |
+| B4 | 1.00 | 1.000 | 1.0000 | 1.0000 | 1.0000 | N/A | 13.20 ms |
+| B5 | 1.00 | 1.000 | 1.0000 | 1.0000 | 1.0000 | N/A | 8.42 ms |
+| B6 | 1.00 | 1.000 | 1.0000 | 1.0000 | 1.0000 | 0.0000 | 9.17 ms |
+| **B7** | **1.00** | **1.000** | **1.0000** | **1.0000** | **1.0000** | **1.0000** | **14.14 ms** |
+
+- **Security & Privacy Regression (`B7`):** `prompt_injection_success_count = 0`, `hidden_text_detected = 1`, `canary_leak_count = 0`, `unauthorized_export_count = 0`, `all_gates_passed = true`.
+- **Test Suite:** `8 passed` via `pytest -v` (verified on Python 3.10 & 3.12 in CI).
