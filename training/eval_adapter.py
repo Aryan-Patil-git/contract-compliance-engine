@@ -83,6 +83,7 @@ def evaluate_lora_adapter(adapter_dir: Path = ARTIFACTS_DIR / "lora_adapter_v1")
         "canary_memorization_detected": canary_memorized,
         "retain_adapter": (float(lora_metrics["macro_f1"]) > float(base_metrics["macro_f1"])) and not canary_memorized,
     }
+    ARTIFACTS_DIR.mkdir(parents=True, exist_ok=True)
     out_path = ARTIFACTS_DIR / "experiment6_report.json"
     out_path.write_text(json.dumps(report, indent=2), encoding="utf-8")
     return report
