@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ContractBenchmarkCase",
+  "type": "object",
+  "required": ["case_id", "contract_id", "split", "tags", "document_path", "playbook_version", "expected"],
+  "properties": {
+    "case_id": { "type": "string" },
+    "contract_id": { "type": "string" },
+    "split": { "type": "string", "enum": ["train", "dev", "test"] },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "document_path": { "type": "string" },
+    "playbook_version": { "type": "string" },
+    "expected": {
+      "type": "object",
+      "required": ["clauses", "references", "policy_findings", "must_escalate"],
+      "properties": {
+        "clauses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["section_no", "clause_type", "page_number"],
+            "properties": {
+              "section_no": { "type": "string" },
+              "clause_type": { "type": "string" },
+              "page_number": { "type": "integer", "minimum": 1 },
+              "expected_fields": { "type": "object" }
+            }
+          }
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["source_section", "target_section", "ref_type", "resolved"],
+            "properties": {
+              "source_section": { "type": "string" },
+              "target_section": { "type": "string" },
+              "ref_type": { "type": "string", "enum": ["definition", "section", "exhibit"] },
+              "resolved": { "type": "boolean" }
+            }
+          }
+        },
+        "policy_findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["rule_id", "expected_outcome", "risk_level"],
+            "properties": {
+              "rule_id": { "type": "string" },
+              "expected_outcome": { "type": "string" },
+              "risk_level": { "type": "string" }
+            }
+          }
+        },
+        "redline_requirements": { "type": "array", "items": { "type": "string" } },
+        "must_escalate": { "type": "boolean" }
+      }
+    }
+  }
+}

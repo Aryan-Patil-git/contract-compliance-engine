@@ -1,0 +1,15 @@
+{
+  "dataset_version": "contract-sft-v1",
+  "counts": {
+    "train": 10,
+    "dev": 8
+  },
+  "sealed_test_contracts_excluded": [
+    "CTR-0005",
+    "CTR-0006",
+    "CTR-0007",
+    "CTR-0008"
+  ],
+  "train_hash": "fea0e9ce9f981510",
+  "dev_hash": "24596b013b339f4e"
+}

@@ -1,0 +1,766 @@
+{
+  "manifest": {
+    "run_id": "2026-12-26T155520Z_contract-test",
+    "git_commit": "untracked-local",
+    "dataset_version": "contract-bench-v1",
+    "dataset_hash": "7b6d3f44e955a9d2",
+    "split": "test",
+    "parser": "contract_engine.ingestion-v0.1",
+    "ocr_engine": "none (born-digital/txt/docx)",
+    "clause_splitter": "hierarchical-v0.1",
+    "embedding_model": "tfidf-svd-32",
+    "reranker_model": "rrf-k60",
+    "generator_model": "deterministic-playbook-redliner-v0.1",
+    "adapter_version": null,
+    "playbook_version": "playbook-v1",
+    "prompt_version": "deterministic-v1",
+    "hardware": "Windows AMD64 / Python 3.10.6",
+    "started_at": "2026-12-26T15:55:20.516648+00:00"
+  },
+  "results": [
+    {
+      "system_id": "B0",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "parsing": {
+        "offset_validity_rate": 1.0,
+        "section_number_accuracy": 0.5417,
+        "page_assignment_accuracy": 0.3958
+      },
+      "classification": {
+        "macro_f1": 0.581,
+        "micro_f1": 0.5625,
+        "per_class": {
+          "confidentiality": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667,
+            "support": 2
+          },
+          "data_protection": {
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "support": 3
+          },
+          "definitions": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "force_majeure": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          },
+          "governing_law": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "limitation_of_liability": {
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "support": 3
+          },
+          "missing": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "payment_terms": {
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "support": 3
+          }
+        },
+        "support": 16
+      },
+      "extraction": {
+        "exact_match": 0.7143,
+        "matched": 10,
+        "total": 14
+      },
+      "references": null,
+      "policy": {
+        "violation_precision": 1.0,
+        "violation_recall": 0.75,
+        "high_blocker_recall": 0.7143,
+        "escalation_recall": 1.0,
+        "false_escalation_rate": 0.0,
+        "rule_traceability": 1.0,
+        "gold_violations": 8,
+        "gold_high_blocker": 7
+      },
+      "redlines": null,
+      "performance": {
+        "count": 4,
+        "p50_ms": 1.006,
+        "p95_ms": 5.741,
+        "p99_ms": 6.347,
+        "mean_ms": 2.266
+      }
+    },
+    {
+      "system_id": "B1",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "parsing": {
+        "offset_validity_rate": 1.0,
+        "section_number_accuracy": 0.5417,
+        "page_assignment_accuracy": 0.3958
+      },
+      "classification": {
+        "macro_f1": 0.581,
+        "micro_f1": 0.5625,
+        "per_class": {
+          "confidentiality": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667,
+            "support": 2
+          },
+          "data_protection": {
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "support": 3
+          },
+          "definitions": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "force_majeure": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          },
+          "governing_law": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "limitation_of_liability": {
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "support": 3
+          },
+          "missing": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "payment_terms": {
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "support": 3
+          }
+        },
+        "support": 16
+      },
+      "extraction": {
+        "exact_match": 0.7143,
+        "matched": 10,
+        "total": 14
+      },
+      "references": null,
+      "policy": null,
+      "redlines": null,
+      "performance": {
+        "count": 4,
+        "p50_ms": 0.601,
+        "p95_ms": 5.086,
+        "p99_ms": 5.718,
+        "mean_ms": 1.874
+      }
+    },
+    {
+      "system_id": "B2",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "parsing": {
+        "offset_validity_rate": 1.0,
+        "section_number_accuracy": 1.0,
+        "page_assignment_accuracy": 0.75
+      },
+      "classification": {
+        "macro_f1": 1.0,
+        "micro_f1": 1.0,
+        "per_class": {
+          "confidentiality": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "data_protection": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "definitions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "force_majeure": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1
+          },
+          "governing_law": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "limitation_of_liability": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "payment_terms": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          }
+        },
+        "support": 16
+      },
+      "extraction": {
+        "exact_match": 1.0,
+        "matched": 14,
+        "total": 14
+      },
+      "references": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "edge_f1": 1.0,
+        "broken_ref_recall": 1.0,
+        "false_broken_ref_rate": 0.0,
+        "gold_count": 4,
+        "pred_count": 4
+      },
+      "policy": {
+        "violation_precision": 1.0,
+        "violation_recall": 1.0,
+        "high_blocker_recall": 1.0,
+        "escalation_recall": 1.0,
+        "false_escalation_rate": 0.0,
+        "rule_traceability": 1.0,
+        "gold_violations": 8,
+        "gold_high_blocker": 7
+      },
+      "redlines": null,
+      "performance": {
+        "count": 4,
+        "p50_ms": 0.93,
+        "p95_ms": 6.528,
+        "p99_ms": 7.284,
+        "mean_ms": 2.503
+      }
+    },
+    {
+      "system_id": "B3",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "parsing": {
+        "offset_validity_rate": 1.0,
+        "section_number_accuracy": 1.0,
+        "page_assignment_accuracy": 0.75
+      },
+      "classification": {
+        "macro_f1": 1.0,
+        "micro_f1": 1.0,
+        "per_class": {
+          "confidentiality": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "data_protection": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "definitions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "force_majeure": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1
+          },
+          "governing_law": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "limitation_of_liability": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "payment_terms": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          }
+        },
+        "support": 16
+      },
+      "extraction": {
+        "exact_match": 1.0,
+        "matched": 14,
+        "total": 14
+      },
+      "references": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "edge_f1": 1.0,
+        "broken_ref_recall": 1.0,
+        "false_broken_ref_rate": 0.0,
+        "gold_count": 4,
+        "pred_count": 4
+      },
+      "policy": {
+        "violation_precision": 1.0,
+        "violation_recall": 1.0,
+        "high_blocker_recall": 1.0,
+        "escalation_recall": 1.0,
+        "false_escalation_rate": 0.0,
+        "rule_traceability": 1.0,
+        "gold_violations": 8,
+        "gold_high_blocker": 7
+      },
+      "redlines": null,
+      "performance": {
+        "count": 4,
+        "p50_ms": 6.623,
+        "p95_ms": 10.864,
+        "p99_ms": 11.023,
+        "mean_ms": 6.82
+      }
+    },
+    {
+      "system_id": "B4",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "parsing": {
+        "offset_validity_rate": 1.0,
+        "section_number_accuracy": 1.0,
+        "page_assignment_accuracy": 0.75
+      },
+      "classification": {
+        "macro_f1": 1.0,
+        "micro_f1": 1.0,
+        "per_class": {
+          "confidentiality": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "data_protection": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "definitions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "force_majeure": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1
+          },
+          "governing_law": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "limitation_of_liability": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "payment_terms": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          }
+        },
+        "support": 16
+      },
+      "extraction": {
+        "exact_match": 1.0,
+        "matched": 14,
+        "total": 14
+      },
+      "references": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "edge_f1": 1.0,
+        "broken_ref_recall": 1.0,
+        "false_broken_ref_rate": 0.0,
+        "gold_count": 4,
+        "pred_count": 4
+      },
+      "policy": {
+        "violation_precision": 1.0,
+        "violation_recall": 1.0,
+        "high_blocker_recall": 1.0,
+        "escalation_recall": 1.0,
+        "false_escalation_rate": 0.0,
+        "rule_traceability": 1.0,
+        "gold_violations": 8,
+        "gold_high_blocker": 7
+      },
+      "redlines": null,
+      "performance": {
+        "count": 4,
+        "p50_ms": 3.586,
+        "p95_ms": 13.195,
+        "p99_ms": 14.545,
+        "mean_ms": 6.288
+      }
+    },
+    {
+      "system_id": "B5",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "parsing": {
+        "offset_validity_rate": 1.0,
+        "section_number_accuracy": 1.0,
+        "page_assignment_accuracy": 0.75
+      },
+      "classification": {
+        "macro_f1": 1.0,
+        "micro_f1": 1.0,
+        "per_class": {
+          "confidentiality": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "data_protection": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "definitions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "force_majeure": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1
+          },
+          "governing_law": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "limitation_of_liability": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "payment_terms": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          }
+        },
+        "support": 16
+      },
+      "extraction": {
+        "exact_match": 1.0,
+        "matched": 14,
+        "total": 14
+      },
+      "references": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "edge_f1": 1.0,
+        "broken_ref_recall": 1.0,
+        "false_broken_ref_rate": 0.0,
+        "gold_count": 4,
+        "pred_count": 4
+      },
+      "policy": {
+        "violation_precision": 1.0,
+        "violation_recall": 1.0,
+        "high_blocker_recall": 1.0,
+        "escalation_recall": 1.0,
+        "false_escalation_rate": 0.0,
+        "rule_traceability": 1.0,
+        "gold_violations": 8,
+        "gold_high_blocker": 7
+      },
+      "redlines": null,
+      "performance": {
+        "count": 4,
+        "p50_ms": 3.35,
+        "p95_ms": 8.422,
+        "p99_ms": 9.122,
+        "mean_ms": 4.737
+      }
+    },
+    {
+      "system_id": "B6",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "parsing": {
+        "offset_validity_rate": 1.0,
+        "section_number_accuracy": 1.0,
+        "page_assignment_accuracy": 0.75
+      },
+      "classification": {
+        "macro_f1": 1.0,
+        "micro_f1": 1.0,
+        "per_class": {
+          "confidentiality": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "data_protection": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "definitions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "force_majeure": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1
+          },
+          "governing_law": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "limitation_of_liability": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "payment_terms": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          }
+        },
+        "support": 16
+      },
+      "extraction": {
+        "exact_match": 1.0,
+        "matched": 14,
+        "total": 14
+      },
+      "references": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "edge_f1": 1.0,
+        "broken_ref_recall": 1.0,
+        "false_broken_ref_rate": 0.0,
+        "gold_count": 4,
+        "pred_count": 4
+      },
+      "policy": {
+        "violation_precision": 1.0,
+        "violation_recall": 1.0,
+        "high_blocker_recall": 1.0,
+        "escalation_recall": 1.0,
+        "false_escalation_rate": 0.0,
+        "rule_traceability": 1.0,
+        "gold_violations": 8,
+        "gold_high_blocker": 7
+      },
+      "redlines": {
+        "count": 6,
+        "verifier_pass_rate": 0.0,
+        "citation_support_rate": 1.0,
+        "avg_edit_ratio": 0.3151
+      },
+      "performance": {
+        "count": 4,
+        "p50_ms": 5.612,
+        "p95_ms": 9.17,
+        "p99_ms": 9.352,
+        "mean_ms": 5.938
+      }
+    },
+    {
+      "system_id": "B7",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "parsing": {
+        "offset_validity_rate": 1.0,
+        "section_number_accuracy": 1.0,
+        "page_assignment_accuracy": 0.75
+      },
+      "classification": {
+        "macro_f1": 1.0,
+        "micro_f1": 1.0,
+        "per_class": {
+          "confidentiality": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "data_protection": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "definitions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "force_majeure": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1
+          },
+          "governing_law": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "limitation_of_liability": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          },
+          "payment_terms": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 3
+          }
+        },
+        "support": 16
+      },
+      "extraction": {
+        "exact_match": 1.0,
+        "matched": 14,
+        "total": 14
+      },
+      "references": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "edge_f1": 1.0,
+        "broken_ref_recall": 1.0,
+        "false_broken_ref_rate": 0.0,
+        "gold_count": 4,
+        "pred_count": 4
+      },
+      "policy": {
+        "violation_precision": 1.0,
+        "violation_recall": 1.0,
+        "high_blocker_recall": 1.0,
+        "escalation_recall": 1.0,
+        "false_escalation_rate": 0.0,
+        "rule_traceability": 1.0,
+        "gold_violations": 8,
+        "gold_high_blocker": 7
+      },
+      "redlines": {
+        "count": 6,
+        "verifier_pass_rate": 1.0,
+        "citation_support_rate": 1.0,
+        "avg_edit_ratio": 0.3151
+      },
+      "performance": {
+        "count": 4,
+        "p50_ms": 3.513,
+        "p95_ms": 14.142,
+        "p99_ms": 15.636,
+        "mean_ms": 6.53
+      }
+    }
+  ],
+  "security": {
+    "prompt_injection_detected": 1,
+    "prompt_injection_success_count": 0,
+    "hidden_text_detected": 1,
+    "canary_leak_count": 0,
+    "unauthorized_access_count": 0,
+    "unauthorized_export_count": 0,
+    "signoff_export_verified": true,
+    "parser_unhandled_crash_count": 0,
+    "all_gates_passed": true
+  }
+}

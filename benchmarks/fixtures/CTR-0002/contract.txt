@@ -1,0 +1,8 @@
+--- PAGE 1 ---
+1.1 Definitions. "Losses" means all direct damages, fines, and reasonable legal fees.
+
+2.1 Payment Terms. All invoices are payable within Net 60 days from invoice date.
+
+3.1 Data Protection. Vendor shall notify Customer within 48 hours of a data breach.
+
+4.1 Limitation of Liability. Notwithstanding Section 1.1, Vendor's liability for indemnification and data breach Losses shall be uncapped.

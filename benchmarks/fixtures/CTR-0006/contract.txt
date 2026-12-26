@@ -1,0 +1,9 @@
+--- PAGE 1 ---
+1.4 Definitions. "Covered Claims" means third-party indemnification and data breach claims.
+
+2.1 Data Protection. Vendor shall notify Customer of any personal data breach within 120 hours.
+
+--- PAGE 2 ---
+9.2 Limitation of Liability. Subject to Section 1.4, Vendor's liability for Covered Claims and indemnification shall be uncapped.
+
+10.1 Governing Law. This Agreement is governed by the laws of the State of Nevada, without regard to conflict principles.

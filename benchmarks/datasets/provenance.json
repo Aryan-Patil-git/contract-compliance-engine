@@ -1,0 +1,85 @@
+{
+  "dataset_version": "contract-bench-v1",
+  "sources": [
+    {
+      "source_id": "CTR-0001",
+      "title": "Synthetic Commercial Contract CTR-0001",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "format": "txt",
+      "split": "train",
+      "document_hash": "7ab01e8b07cdb6048b751c402b1f8c0695be5ebe356d7abdc11a698ea1f9e392"
+    },
+    {
+      "source_id": "CTR-0002",
+      "title": "Synthetic Commercial Contract CTR-0002",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "format": "txt",
+      "split": "train",
+      "document_hash": "1ff718063c014e9f882b87f2a7115128bcece44c5ac50117c8bfe26412700754"
+    },
+    {
+      "source_id": "CTR-0003",
+      "title": "Synthetic Commercial Contract CTR-0003",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "format": "docx",
+      "split": "dev",
+      "document_hash": "7badfe7104b5364665bda5f232570e60cc1da44a96180d0f687f19317c787128"
+    },
+    {
+      "source_id": "CTR-0004",
+      "title": "Synthetic Commercial Contract CTR-0004",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "format": "txt",
+      "split": "dev",
+      "document_hash": "15e0eb8c6c2770f2dd3373b79a429ac19266815fdb2cf930b937caf810f3da26"
+    },
+    {
+      "source_id": "CTR-0005",
+      "title": "Synthetic Commercial Contract CTR-0005",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "format": "txt",
+      "split": "test",
+      "document_hash": "eba4553ea3a205c1489bcbd9a039e842db3410369ddf5be723221b92ee3c13bc"
+    },
+    {
+      "source_id": "CTR-0006",
+      "title": "Synthetic Commercial Contract CTR-0006",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "format": "txt",
+      "split": "test",
+      "document_hash": "739614d9b44a5f763bfec35c78c3c470cc70f0fca810fb529db5d896868edde1"
+    },
+    {
+      "source_id": "CTR-0007",
+      "title": "Synthetic Commercial Contract CTR-0007",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "format": "txt",
+      "split": "test",
+      "document_hash": "7ba59521ba063959ffc05f82cecea3ba1d881fa5bbb0cc63241afbe56392127f"
+    },
+    {
+      "source_id": "CTR-0008",
+      "title": "Synthetic Commercial Contract CTR-0008",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "format": "docx",
+      "split": "test",
+      "document_hash": "798a989975f578431fecc672dfb034a8b223f35bc0eed554d0050179c7999f84"
+    }
+  ]
+}

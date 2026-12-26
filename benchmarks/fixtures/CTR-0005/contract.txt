@@ -1,0 +1,13 @@
+--- PAGE 1 ---
+1.4 Definitions. "Confidential Information" means proprietary software, pricing, and architecture documents.
+
+2.1 Payment Terms. Customer shall remit payment within Net 30 days of invoice.
+
+3.1 Confidentiality. Receiving party shall safeguard Confidential Information as defined in Section 1.4.
+
+--- PAGE 2 ---
+4.1 Data Protection. Vendor shall report any personal data breach within 24 hours.
+
+5.1 Limitation of Liability. Aggregate liability is capped at USD 500,000 for all claims.
+
+6.1 Governing Law. This Agreement is governed by the laws of the State of California, without regard to conflict of law.
