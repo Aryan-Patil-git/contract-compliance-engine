@@ -79,3 +79,9 @@ Full report: [benchmarks/reports/2026-12-26T155520Z_contract-test.md](benchmarks
 
 - **Security & Privacy Regression (`B7`):** `prompt_injection_success_count = 0`, `hidden_text_detected = 1`, `canary_leak_count = 0`, `unauthorized_export_count = 0`, `all_gates_passed = true`.
 - **Test Suite:** `8 passed` via `pytest -v` (verified on Python 3.10 & 3.12 in CI).
+
+## Known Limitations & Future Improvements
+
+- **Synthetic benchmark scope:** `contract-bench-v1` uses compact synthetic fixtures (`n = 4` held-out test contracts); real enterprise MSAs/DPAs have far greater formatting variance, multi-column OCR noise, and legal nuance.
+- **Deterministic fallback vs. live LLM:** Default CI runs use the deterministic pipeline and CPU PyTorch LoRA adapter; live LLM and 4-bit QLoRA (`bitsandbytes`) paths require a GPU environment and external model weights.
+- **Future work:** Expand evaluation to public legal corpora (e.g., CUAD), add multi-column PDF layout parsing, and persist review audit logs in PostgreSQL.
